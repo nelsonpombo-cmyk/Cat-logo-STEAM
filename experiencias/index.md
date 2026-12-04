@@ -118,6 +118,27 @@ As experiências aqui documentadas são fruto da pesquisa de doutorado e do arti
 
 ---
 
+### ✍️ Traços que Tocam
+
+> Experiência de construção coletiva de duas canetas sonoras: uma baseada na condutividade do grafite e outra baseada em sensor óptico, Arduino e código.
+
+**Objetivo:** Investigar como gesto, marca, circuito, leitura e regra podem transformar um desenho em som.
+
+**Percurso:** Máquina do Traço → preto, branco e silêncio → circuito condutivo → leitura óptica → desenho como partitura → intervenção externa.
+
+**Conexões STEAM:**
+- **Ciência:** luz, reflexão, resistência, condutividade e som;
+- **Tecnologia:** circuitos, sensores, Arduino e código;
+- **Engenharia:** prototipagem de canetas, suportes e conexões;
+- **Artes:** graffiti, desenho, escuta, composição e performance;
+- **Pensamento crítico:** linguagem, classificação, silêncio e poder.
+
+**Materializa:** A passagem da marca corporal à interpretação técnica, sem tratar a leitura da máquina como compreensão do sentido do desenho.
+
+[Abrir a experiência Traços que Tocam](tracos-que-tocam.md)
+
+---
+
 ### 📝 Diário de Bordo
 
 > Dispositivo metacognitivo para registro de hipóteses, erros e descobertas ao longo do percurso.
