@@ -139,6 +139,18 @@ As experiências aqui documentadas são fruto da pesquisa de doutorado e do arti
 
 ---
 
+### 📢 Dub Sirene
+
+> Ideia inicial de um instrumento experimental para investigar eco, repetição, altura, ruído e controle coletivo do som.
+
+**Estado:** em desenvolvimento, na etapa de levantamento de hipóteses e primeiros caminhos de prototipagem.
+
+**Pergunta:** Como construir um instrumento que permita transformar um som simples em uma paisagem de tensão, repetição, eco e movimento?
+
+[Abrir a página inicial do Dub Sirene](dub-sirene.md)
+
+---
+
 ### 📝 Diário de Bordo
 
 > Dispositivo metacognitivo para registro de hipóteses, erros e descobertas ao longo do percurso.
