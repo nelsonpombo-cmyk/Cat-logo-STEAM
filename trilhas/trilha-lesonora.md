@@ -31,6 +31,16 @@ A proposta pode ser realizada com estudantes, professores, grupos de pesquisa, o
 
 Não é necessário começar com conhecimento de programação ou eletrônica. O percurso começa pela escuta, pelo corpo e pelos materiais disponíveis.
 
+## Condição ética para aplicação e pesquisa
+
+Esta página descreve uma proposta pedagógica. A atividade educativa, a documentação pública e a produção de dados para uma pesquisa de doutorado são dimensões relacionadas, mas não são a mesma coisa.
+
+Antes de produzir dados destinados à tese, o pesquisador responsável deve definir o protocolo com o programa de pós-graduação, a instituição e o Comitê de Ética em Pesquisa competente. A participação de adolescentes, os procedimentos de registro, os riscos e as formas de consentimento e assentimento devem ser avaliados antes da coleta destinada à pesquisa, conforme as normas institucionais aplicáveis.
+
+O estudante pode participar da atividade pedagógica e não autorizar sua imagem, voz, fala ou produção identificável para a pesquisa ou para publicação. Essa recusa não pode gerar prejuízo pedagógico, constrangimento ou perda de acesso aos materiais. A equipe deve oferecer uma forma equivalente de participação e registro não identificável quando isso for necessário.
+
+O consentimento do responsável e o assentimento do estudante devem ser obtidos em linguagem acessível e de forma adequada ao contexto. A autorização para participar da atividade não autoriza automaticamente o uso de imagem, voz, entrevistas, textos, desenhos ou produções em tese, artigo, congresso, aula, site ou rede social.
+
 ## Duração e organização
 
 A versão de referência considera:
@@ -175,7 +185,15 @@ Antes de publicar qualquer registro, a equipe deve verificar:
 - segurança do armazenamento;
 - revisão da equipe responsável.
 
-O processo de pesquisa deve ser organizado em ambiente institucional restrito. O GitHub deve receber apenas documentação pública revisada, códigos, esquemas e relatos sem dados pessoais desnecessários.
+O participante deve poder retirar sua autorização nos limites e nas condições informados no protocolo aprovado. A equipe deve registrar a solicitação, interromper o uso futuro do material quando aplicável e verificar se existem cópias já publicadas ou compartilhadas que precisam ser removidas.
+
+O processo de pesquisa deve ser organizado em ambiente institucional restrito. Registros brutos, termos, contatos, transcrições e a chave que relaciona códigos a identidades não devem ser armazenados no GitHub ou no quadro público do projeto.
+
+O GitHub deve receber apenas documentação pública revisada, códigos, esquemas e relatos sem dados pessoais desnecessários. Os arquivos de pesquisa devem ter acesso controlado, backup, prazo de retenção e procedimento de descarte definidos no protocolo institucional.
+
+Os riscos da atividade incluem acidentes com ferramentas, fontes, motores e produtos químicos, além de desconforto corporal, exposição involuntária, identificação indireta e constrangimento. A equipe deve reduzir esses riscos, interromper a atividade quando necessário e registrar ocorrências em ambiente restrito. Nenhum estudante deve ser apresentado como exemplo de erro, dificuldade ou desempenho sem autorização e justificativa pedagógica.
+
+Os resultados devem ser devolvidos à escola e aos participantes em linguagem acessível. A tese ou a publicação acadêmica não deve ser a única forma de circulação do conhecimento produzido.
 
 ## Avaliação processual
 
@@ -206,6 +224,8 @@ Autoria e colaboração:
 Registro autorizado:
 Próxima pergunta:
 ```
+
+Antes de compartilhar essa ficha, a equipe deve remover nomes e informações identificáveis que não sejam necessários. Imagens, áudios, vídeos, falas e trabalhos de estudantes só entram na documentação pública depois da verificação da autorização correspondente.
 
 ## Estado da trilha
 
