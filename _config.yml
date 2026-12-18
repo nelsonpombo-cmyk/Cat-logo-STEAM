@@ -31,6 +31,8 @@ navigation:
     url: /biblioteca/
   - title: Trilhas
     url: /trilhas/
+  - title: Projetos Integradores
+    url: /projetos/
   - title: Diário
     url: /diario/
 

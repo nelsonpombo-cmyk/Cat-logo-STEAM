@@ -5,7 +5,9 @@ title: Experiências
 
 # Experiências
 
-Relatos, sequências didáticas e roteiros práticos desenvolvidos no REMUS Livre.
+Relatos de ações, práticas, protótipos e situações de aprendizagem desenvolvidos no REMUS Livre.
+
+Uma experiência é uma ação delimitada: construir uma Caneta Sonora, testar um sensor, jogar um desafio de escuta, montar um oscilador ou realizar uma atividade com um software. Quando várias experiências são organizadas em uma sequência didática, elas podem formar uma [Trilha](../trilhas/).
 
 As experiências aqui documentadas são fruto da pesquisa de doutorado e do artigo *"Por um instrumento de análise crítica de recursos digitais para a Educação Musical STEAM"*, e materializam os pilares do REMUS Livre: autonomia, construcionismo, aprendizagem criativa e individuação técnica.
 
@@ -148,29 +150,6 @@ As experiências aqui documentadas são fruto da pesquisa de doutorado e do arti
 **Pergunta:** Como construir um instrumento que permita transformar um som simples em uma paisagem de tensão, repetição, eco e movimento?
 
 [Abrir a página inicial do Dub Sirene](dub-sirene.md)
-
----
-
-### 📝 Diário de Bordo
-
-> Dispositivo metacognitivo para registro de hipóteses, erros e descobertas ao longo do percurso.
-
-**Objetivo:** Documentar o processo criativo, valorizando o erro como dado de investigação.
-
-**O que registrar:**
-- Hipóteses iniciais
-- Desenhos esquemáticos
-- O que "não soou como o esperado"
-- Soluções encontradas
-- Códigos que "não rodaram"
-- Ajustes e reformulações
-
-**Conexões STEAM:**
-- **Tecnologia:** Registro digital (blogs, portfólios).
-- **Artes:** Documentação da criação sonora.
-- **Ciência/Matemática:** Registro de hipóteses e resultados.
-
-**Materializa:** A curiosidade epistemológica (Freire) e o debugging criativo (Papert).
 
 ---
 
