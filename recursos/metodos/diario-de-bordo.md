@@ -95,3 +95,5 @@ A documentação pública deve ser revisada e, quando necessário, anonimizada. 
 ## Modelo completo
 
 Use o [modelo de postagem textual do Diário](../../diario/modelo-postagem.md) para transformar as pistas em um relato mais desenvolvido.
+
+Para uma ficha simples, baixável e adaptável, use o [modelo genérico de Diário de Bordo](../../diario/modelo-diario-de-bordo.md).

@@ -71,8 +71,6 @@ O REMUS Livre está organizado em camadas complementares, que articulam curadori
 
 O REMUS Livre é um **recurso vivo, autoral e aberto**: seu conteúdo cresce com a pesquisa, a prática pedagógica e as contribuições que respeitam sua premissa de acesso, adaptação e compartilhamento.
 
-REMUS Livre, MUSICSTEAM e LESONORA podem se relacionar em projetos e documentações específicas, mas não formam uma hierarquia entre si. O REMUS mantém sua autonomia autoral; o MUSICSTEAM corresponde ao projeto institucional financiado e voltado à pesquisa e à prestação de contas; e o LESONORA é um projeto ou laboratório que pode ser documentado no REMUS quando houver vínculo e autorização adequados.
-
 ---
 
 *O REMUS mantém relação de pesquisa com o **NECT** – Núcleo de Estudos e Pesquisas sobre Educação, Comunicação e Tecnologia. As relações institucionais específicas são apresentadas em [Projetos Integradores](projetos/).*

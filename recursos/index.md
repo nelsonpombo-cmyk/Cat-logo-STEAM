@@ -19,7 +19,9 @@ Uma ficha de recurso pode informar: `tipo`, faixa etária, duração, plataforma
 - [MuseScore](musescore.md) – Editor de partituras livre e colaborativo.
 - [LilyPond](lilypond.md) – Sistema de engraving musical baseado em texto.
 
-### 🎛️ Produção e edição de áudio
+### 🎚️ DAWs — Digital Audio Workstations
+
+Produção e edição de áudio, gravação, síntese e construção de timbres.
 
 - [Audacity](audacity.md) – Editor de áudio para gravação, edição e análise espectral.
 - [LMMS](lmms.md) – Estação de áudio digital para produção musical e beats.
@@ -33,7 +35,7 @@ Uma ficha de recurso pode informar: `tipo`, faixa etária, duração, plataforma
 
 ---
 
-## Jogos
+## 🎮 Jogos
 
 Jogos entram em Recursos como um tipo de recurso pedagógico, lúdico, musical ou investigativo. Eles podem ser usados em uma atividade, como etapa de um percurso ou como ponto de partida para a criação de novas regras.
 
@@ -46,9 +48,9 @@ Também podem ser incorporados jogos de escuta, jogos musicais presenciais, jogo
 
 ---
 
-## Instrumentos e interfaces
+## 🎛️ Instrumentos e interfaces
 
-### 🎛️ NIME – Novas Interfaces para Expressão Musical
+### 🎛️ NIME — Novas Interfaces para Expressão Musical
 
 - [Arduino](nime/arduino.md) – Microcontrolador para interfaces com sensores.
 - [Theremin de Luz](nime/theremin-luz.md) – Interface que transforma luz e sombra em som.
@@ -59,7 +61,7 @@ Também podem ser incorporados jogos de escuta, jogos musicais presenciais, jogo
 
 ---
 
-## Materiais e componentes
+## 🧰 Materiais e componentes
 
 Esta categoria reúne objetos, materiais e componentes físicos que podem participar de protótipos e instrumentos, sem confundi-los com softwares ou métodos:
 
@@ -74,15 +76,16 @@ A disponibilidade, o custo e a possibilidade de doação devem ser registrados e
 
 ---
 
-## Métodos e documentação
+## 📝 Métodos e documentação
 
 - [Diário de Bordo](metodos/diario-de-bordo.md) – Método pedagógico e instrumento de documentação, adaptável ao papel, ao áudio, à web ou a um futuro aplicativo offline.
+- [Modelo genérico de Diário de Bordo](../diario/modelo-diario-de-bordo.md) – Documento Markdown para baixar, imprimir, preencher e adaptar.
 
 O [arquivo do Diário](../diario/) reúne registros concretos ligados a Percursos e Projetos Integradores. O método é reutilizável; cada registro é situado e deve respeitar as condições éticas e de privacidade da pesquisa e da escola.
 
 ---
 
-## Referências pedagógicas
+## 📚 Referências pedagógicas
 
 - [Notação](notacao.md) – Guia sobre leitura e escrita musical.
 - [Produção Sonora](producao-sonora.md) – Roteiros e projetos para criação musical.
@@ -90,7 +93,7 @@ O [arquivo do Diário](../diario/) reúne registros concretos ligados a Percurso
 
 ---
 
-## Compatibilidade e acesso
+## 🔌 Compatibilidade e acesso
 
 Sempre que possível, as fichas devem indicar se o recurso funciona em **Linux, macOS, Windows, Android, iOS/iPadOS, Web ou em contexto físico/presencial**, além de informar se funciona **offline, online ou de modo híbrido**.
 

@@ -17,6 +17,6 @@ A mudança não apaga a distinção entre uma ação delimitada e uma sequência
 - [Dub Sirene](dub-sirene.md)
 - [Fabrincando Sons com o Violão](fabrincando-sons-com-o-violao.md)
 
-Consulte o [índice unificado de Percursos](../percursos/) para localizar também o Theremin de Luz, o Enigma das Frequências, o percurso Do Enigma à NIME, a Luthieria Digital e os demais processos em desenvolvimento.
+Consulte o [índice unificado de Percursos](../percursos/) para localizar também o Theremin de Luz, o Enigma das Frequências, o percurso Do Enigma à NIME, o Estúdio Digital e os demais processos em desenvolvimento.
 
 Os registros de cada processo podem ser relacionados ao [Diário de Bordo](../diario/) e aos [Projetos Integradores](../projetos/).

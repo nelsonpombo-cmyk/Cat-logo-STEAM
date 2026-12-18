@@ -46,7 +46,7 @@ O foco está no processo: o que se pergunta, o que se tenta, o que muda, o que s
 
 - [O Enigma das Frequências](../jogos/enigma-das-frequencias.md) — investigação de acústica, frequência, ressonância e timbre.
 - **Ecossistema de Portfólio Sonoro STEAM** — documentação de hipóteses, protótipos e processos de criação.
-- **Luthieria Digital** — síntese, sampling, gravação e construção de timbres.
+- **Estúdio Digital** — síntese, sampling, gravação e construção de timbres.
 - **Do Enigma à NIME** — sequência de investigação, desmontagem, sensores e criação de interfaces.
 
 ## Percursos de iniciação musical
