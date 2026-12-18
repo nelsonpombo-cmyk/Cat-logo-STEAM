@@ -39,6 +39,12 @@ Fichas técnicas e pedagógicas de softwares e apps para educação musical e ST
 
 O GCompris foi reenquadrado na categoria [Jogos](../jogos/), onde sua dimensão de jogo e atividade educacional fica mais visível.
 
+## Jogos relacionados aos recursos
+
+Um recurso pode aparecer em uma atividade lúdica sem deixar de ser um recurso. O [GCompris](../jogos/gcompris.md), o [Scratch](../jogos/scratch.md), o [Enigma das Frequências](../jogos/enigma-das-frequencias.md) e outros jogos podem ser utilizados como disparadores de experiências ou etapas de uma trilha.
+
+Ao consultar um recurso, procure também a seção [Jogos](../jogos/) para encontrar propostas de uso, criação, escuta e investigação relacionadas.
+
 ### 📚 Materiais de Apoio
 
 - [Notação](notacao.md) – Guia sobre leitura e escrita musical.
