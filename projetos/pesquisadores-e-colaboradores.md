@@ -13,9 +13,13 @@ Esta página organiza as funções e os vínculos sem misturar responsabilidades
 
 ## Coordenação e pesquisa
 
-- **Pesquisador ou pesquisadora responsável:** informação a confirmar conforme o projeto institucional e o projeto de doutorado.
-- **Orientação e supervisão:** informação a confirmar conforme o programa de pós-graduação.
-- **Equipe de pesquisa:** nomes e funções serão inseridos com autorização e de acordo com os registros institucionais.
+- **Coordenação do projeto:** Prof.ª Priscila Rezende Moreira.
+- **Subcoordenação do projeto de pesquisa:** Diego de Almeida Pereira.
+- **Pesquisador colaborador:** Prof. Nelson Pombo Jr.
+- **Pesquisadora colaboradora:** Cristiane Abreu Migon.
+- **Pesquisadora colaboradora:** Jessica Magalhães.
+- **Pesquisador colaborador:** Gustavo Castro.
+- **Estudante de iniciação científica:** Gabriela Januzi.
 
 ## Colaboração pedagógica
 
@@ -55,6 +59,8 @@ Data da versão:
 
 As funções devem ser descritas com precisão. Colaboração pontual, coordenação, orientação, autoria e financiamento não são a mesma coisa.
 
-## Atualização desta página
+## Vínculo do projeto
 
-Os nomes e vínculos institucionais serão publicados depois da conferência dos documentos oficiais, da autorização das pessoas envolvidas e da definição das responsabilidades de cada projeto.
+As pessoas listadas participam do projeto **Educação Musical STEAM no Ensino Médio Estadual**, processo FAPEMIG **APQ-06248-24**, com execução prevista até 2027.
+
+Os nomes foram indicados para publicação no REMUS. A página deve ser atualizada caso ocorram mudanças na equipe, nas funções ou no período de execução.

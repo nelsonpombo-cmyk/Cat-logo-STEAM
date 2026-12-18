@@ -58,7 +58,9 @@ A documentação pública deve ser separada dos dados restritos de pesquisa. Ima
 
 ## Instituições, pesquisadores e colaboradores
 
-A organização institucional do LESONORA está sendo construída em diálogo com o REMUS, a Universidade do Estado de Minas Gerais — UEMG, o NECT e o projeto apoiado pela FAPEMIG, conforme os vínculos e dados oficiais a serem registrados.
+O LESONORA está relacionado ao projeto **Educação Musical STEAM no Ensino Médio Estadual**, apoiado pela Fundação de Amparo à Pesquisa do Estado de Minas Gerais — FAPEMIG, processo **APQ-06248-24**, com execução prevista até 2027.
+
+O projeto tem vínculo com a Escola de Música da Universidade do Estado de Minas Gerais — UEMG e com o **NECT — Núcleo de Estudos e Pesquisas sobre Educação, Comunicação e Tecnologia**.
 
 As informações de equipe, instituições, colaboração e financiamento estão reunidas nas páginas:
 

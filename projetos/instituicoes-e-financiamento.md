@@ -13,28 +13,28 @@ Esta página registra os vínculos institucionais de cada projeto com base em do
 
 ## Universidade do Estado de Minas Gerais — UEMG
 
-A UEMG será apresentada conforme a unidade, departamento, programa ou grupo ao qual o projeto estiver formalmente vinculado. A identificação específica será preenchida a partir dos documentos institucionais correspondentes.
+O projeto está vinculado à **Escola de Música da Universidade do Estado de Minas Gerais — UEMG**.
 
 ## NECT
 
-O NECT — Núcleo de Estudos e Pesquisas sobre Educação, Comunicação e Tecnologia — é uma referência de pesquisa e articulação do REMUS. A descrição do vínculo de cada projeto deverá respeitar a forma institucional oficialmente reconhecida.
+O **NECT — Núcleo de Estudos e Pesquisas sobre Educação, Comunicação e Tecnologia** participa da articulação de pesquisa e documentação relacionada ao REMUS e ao projeto integrador LESONORA.
 
 ## FAPEMIG
 
-A FAPEMIG — Fundação de Amparo à Pesquisa do Estado de Minas Gerais — será reconhecida nos projetos apoiados por seus editais ou instrumentos de financiamento.
+A **FAPEMIG — Fundação de Amparo à Pesquisa do Estado de Minas Gerais** apoia o projeto:
+
+> **Educação Musical STEAM no Ensino Médio Estadual**
+
+**Processo:** APQ-06248-24
+
+**Período informado:** até 2027
 
 Para cada projeto apoiado, registrar:
 
-- título oficial;
-- chamada, edital ou programa;
-- número do processo;
-- instituição proponente;
-- coordenação;
-- período de execução;
-- produtos e resultados previstos;
-- forma de reconhecimento definida no instrumento de financiamento.
-
-O título, o número do processo e a natureza do apoio não serão preenchidos por aproximação. A página será atualizada a partir dos documentos oficiais do projeto.
+- instituição proponente: Escola de Música da UEMG;
+- coordenação: Prof.ª Priscila Rezende Moreira;
+- produtos e resultados previstos: conforme o projeto e seus documentos oficiais;
+- forma de reconhecimento: conforme as regras da FAPEMIG e do instrumento de financiamento.
 
 ## Instituições parceiras
 
@@ -51,8 +51,16 @@ Também podem ser registradas:
 
 ## Uso de logotipos e marcas
 
-A publicação de logotipos, marcas e formas específicas de reconhecimento deve seguir as orientações de cada instituição e de cada instrumento de financiamento. O uso do nome de uma instituição como referência não autoriza, por si só, o uso de sua marca.
+A publicação de logotipos, marcas e formas específicas de reconhecimento seguirá as orientações da UEMG, do NECT e da FAPEMIG, além das regras do projeto financiado.
+
+O uso do nome de uma instituição não autoriza, por si só, o uso de sua marca. A equipe ainda deverá criar um procedimento para:
+
+- solicitar e arquivar as autorizações;
+- utilizar arquivos oficiais das marcas;
+- respeitar proporções, cores e áreas de proteção;
+- reconhecer o financiamento em páginas, materiais e eventos;
+- revisar peças antes da publicação.
 
 ## Estado da página
 
-Esta página é uma estrutura inicial. Os dados institucionais serão preenchidos depois da conferência dos documentos oficiais e das autorizações necessárias.
+Os dados institucionais principais foram preenchidos a partir das informações fornecidas pela equipe. O texto de reconhecimento e o uso dos logotipos ainda precisam ser conferidos nos documentos oficiais do projeto e nas orientações das instituições.
