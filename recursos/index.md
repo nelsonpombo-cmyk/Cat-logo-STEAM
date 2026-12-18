@@ -1,55 +1,101 @@
 ---
 layout: default
 title: Recursos
+description: Softwares, jogos, instrumentos, interfaces, materiais, métodos e referências para Educação Musical.
 ---
 
 # Recursos
 
-Fichas técnicas e pedagógicas de softwares e apps para educação musical e STEAM.
+Recursos são materiais, ferramentas, métodos e referências que podem ser usados, combinados e adaptados em diferentes [Percursos](../percursos/).
+
+Uma ficha de recurso pode informar: `tipo`, faixa etária, duração, plataformas compatíveis, acesso online/offline/híbrido, possibilidade de adaptação, acessibilidade, licença, custo, materiais necessários, percursos relacionados e registros de Diário de Bordo.
 
 ---
 
-## Categorias
+## Softwares e ambientes digitais
 
 ### 🎼 Notação Musical
 
 - [MuseScore](musescore.md) – Editor de partituras livre e colaborativo.
 - [LilyPond](lilypond.md) – Sistema de engraving musical baseado em texto.
 
-### 🎛️ Produção e Edição de Áudio
+### 🎛️ Produção e edição de áudio
 
 - [Audacity](audacity.md) – Editor de áudio para gravação, edição e análise espectral.
 - [LMMS](lmms.md) – Estação de áudio digital para produção musical e beats.
-- [Ardour](ardour.md) – DAW profissional para gravação e mixagem multipista.
+- [Ardour](ardour.md) – DAW para gravação e mixagem multipista.
 - [Hydrogen](hydrogen.md) – Drum machine e sequenciador de padrões rítmicos.
 
-### 🎛️ NIME – Novas Interfaces para Expressão Musical
-
-- [Arduino](nime/arduino.md) – Microcontrolador para interfaces com sensores.
-- [Theremin de Luz](nime/theremin-luz.md) – Interface que controla som com luz.
-- [Pure Data](nime/pure-data.md) – Programação visual para som e multimídia.
-- [VCV Rack](nime/vcv-rack.md) – Sintetizador modular virtual.
-- [SuperCollider](nime/supercollider.md) – Linguagem de programação musical.
-- [Sensores e Atuadores](nime/sensores.md) – Exploração de gesto e corpo.
-
-### 🧠 Pensamento Computacional e STEAM
+### 🧠 Pensamento computacional e STEAM
 
 - [Sonic Pi](sonicpi.md) – Live coding musical com Ruby.
 - [GNU Solfege](gnusolfegesonic-pi.md) – Treinamento auditivo e percepção musical.
 
-O GCompris foi reenquadrado na categoria [Jogos](../jogos/), onde sua dimensão de jogo e atividade educacional fica mais visível.
+---
 
-## Jogos relacionados aos recursos
+## Jogos
 
-Um recurso pode aparecer em uma atividade lúdica sem deixar de ser um recurso. O [GCompris](../jogos/gcompris.md), o [Scratch](../jogos/scratch.md), o [Enigma das Frequências](../jogos/enigma-das-frequencias.md) e outros jogos podem ser utilizados como disparadores de experiências ou etapas de uma trilha.
+Jogos entram em Recursos como um tipo de recurso pedagógico, lúdico, musical ou investigativo. Eles podem ser usados em uma atividade, como etapa de um percurso ou como ponto de partida para a criação de novas regras.
 
-Ao consultar um recurso, procure também a seção [Jogos](../jogos/) para encontrar propostas de uso, criação, escuta e investigação relacionadas.
+- [GCompris](../jogos/gcompris.md) – Atividades educacionais digitais.
+- [Scratch](../jogos/scratch.md) – Ambiente de criação com programação por blocos.
+- [O Enigma das Frequências](../jogos/enigma-das-frequencias.md) – Investigação lúdica de acústica, frequência, ressonância e timbre.
+- [Índice histórico de Jogos](../jogos/) – Página de compatibilidade com os conteúdos anteriores.
 
-### 📚 Materiais de Apoio
-
-- [Notação](notacao.md) – Guia sobre leitura e escrita musical.
-- [Produção Sonora](producao-sonora.md) – Roteiros e projetos para criação musical.
+Também podem ser incorporados jogos de escuta, jogos musicais presenciais, jogos analógicos e experiências gamificadas desenvolvidas no próprio REMUS.
 
 ---
 
-*Atualizado em julho de 2026.*
+## Instrumentos e interfaces
+
+### 🎛️ NIME – Novas Interfaces para Expressão Musical
+
+- [Arduino](nime/arduino.md) – Microcontrolador para interfaces com sensores.
+- [Theremin de Luz](nime/theremin-luz.md) – Interface que transforma luz e sombra em som.
+- [Pure Data](nime/pure-data.md) – Programação visual para som e multimídia.
+- [VCV Rack](nime/vcv-rack.md) – Sintetizador modular virtual.
+- [SuperCollider](nime/supercollider.md) – Linguagem de programação musical.
+- [Sensores e Atuadores](nime/sensores.md) – Exploração de gesto, corpo e movimento.
+
+---
+
+## Materiais e componentes
+
+Esta categoria reúne objetos, materiais e componentes físicos que podem participar de protótipos e instrumentos, sem confundi-los com softwares ou métodos:
+
+- CIs e temporizadores, como NE555, NE556, CD4093, CD4046 e amplificadores operacionais;
+- grafite, fios, resistores, potenciômetros, LEDs, LDRs, buzzers e alto-falantes;
+- placas de circuito, protoboards, jumpers, pilhas e fontes;
+- motores, servomotores, rodas, mecanismos e materiais de construção;
+- papel, papelão, madeira, garrafas, latas, membranas e outros objetos cotidianos;
+- ferramentas, instrumentos de medição e equipamentos compartilhados.
+
+A disponibilidade, o custo e a possibilidade de doação devem ser registrados em cada ficha ou projeto, sem presumir que todo recurso esteja disponível em qualquer escola.
+
+---
+
+## Métodos e documentação
+
+- [Diário de Bordo](metodos/diario-de-bordo.md) – Método pedagógico e instrumento de documentação, adaptável ao papel, ao áudio, à web ou a um futuro aplicativo offline.
+
+O [arquivo do Diário](../diario/) reúne registros concretos ligados a Percursos e Projetos Integradores. O método é reutilizável; cada registro é situado e deve respeitar as condições éticas e de privacidade da pesquisa e da escola.
+
+---
+
+## Referências pedagógicas
+
+- [Notação](notacao.md) – Guia sobre leitura e escrita musical.
+- [Produção Sonora](producao-sonora.md) – Roteiros e projetos para criação musical.
+- [Biblioteca](../biblioteca/) – Textos e referências para aprofundamento teórico.
+
+---
+
+## Compatibilidade e acesso
+
+Sempre que possível, as fichas devem indicar se o recurso funciona em **Linux, macOS, Windows, Android, iOS/iPadOS, Web ou em contexto físico/presencial**, além de informar se funciona **offline, online ou de modo híbrido**.
+
+A compatibilidade não é apenas uma especificação técnica: ela ajuda a planejar atividades em contextos com diferentes dispositivos, conexões e condições de acesso.
+
+---
+
+*Os recursos podem ser combinados, adaptados e relacionados a diferentes Percursos. Atualizado em dezembro de 2026.*

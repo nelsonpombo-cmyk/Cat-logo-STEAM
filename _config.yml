@@ -1,7 +1,7 @@
 # Configurações do REMUS Livre
 title: REMUS Livre
 description: Repositório de Recursos Educacionais Abertos para Educação Musical
-author: NECT - Núcleo de Estudos e Pesquisas sobre Educação, Comunicação e Tecnologia
+author: Nelson Pombo Jr. — REMUS Livre
 email: nelsonpombojr@gmail.com
 url: https://nelsonpombo-cmyk.github.io
 baseurl: /Cat-logo-STEAM
@@ -18,21 +18,19 @@ brand:
   font_family: "'Alegreya SC', Georgia, serif"
 
 # Navegação (links no topo)
+# Experiências, Trilhas e Jogos permanecem acessíveis por compatibilidade,
+# mas a organização editorial principal agora é feita por Percursos e Recursos.
 navigation:
   - title: Início
     url: /
   - title: Recursos
     url: /recursos/
-  - title: Experiências
-    url: /experiencias/
-  - title: Jogos
-    url: /jogos/
-  - title: Biblioteca
-    url: /biblioteca/
-  - title: Trilhas
-    url: /trilhas/
+  - title: Percursos
+    url: /percursos/
   - title: Projetos Integradores
     url: /projetos/
+  - title: Biblioteca
+    url: /biblioteca/
   - title: Diário
     url: /diario/
 
