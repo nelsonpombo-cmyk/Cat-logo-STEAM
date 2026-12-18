@@ -27,6 +27,23 @@ Produção e edição de áudio, gravação, síntese e construção de timbres.
 - [LMMS](lmms.md) – Estação de áudio digital para produção musical e beats.
 - [Ardour](ardour.md) – DAW para gravação e mixagem multipista.
 - [Hydrogen](hydrogen.md) – Drum machine e sequenciador de padrões rítmicos.
+- [openDAW](https://opendaw.org/en) – DAW livre, executada no navegador, com foco em educação, gravação, MIDI, síntese e colaboração.
+
+### 🎮 Áudio interativo, movimento e jogos
+
+Recursos para fazer o som responder a ações, deslocamentos, regras, imagens e estados de um jogo ou instalação.
+
+- [Godot — áudio](https://docs.godotengine.org/en/stable/tutorials/audio/index.html) – Motor livre para sincronizar música e efeitos com a movimentação e os eventos do jogo.
+- [Tone.js](https://tonejs.github.io/) – Framework Web Audio para música interativa, síntese, samples, efeitos e agendamento no navegador.
+- [p5.js](https://p5js.org/) e [p5.sound](https://p5js.org/reference/#/libraries/p5.sound) – Código criativo para combinar animação, interação, movimento e som.
+
+### 🎨 Arte sonora e áudio espacial
+
+Práticas e ferramentas para criar obras sonoras, instalações, narrativas espaciais e experiências baseadas em escuta e deslocamento.
+
+- **Arte sonora** – criação com ruído, voz, ambiente, gravação, silêncio, objetos, escuta e espacialização.
+- [ECHOES](https://echoes.xyz/) – plataforma para experiências de áudio locativo, soundwalks e narrativas acionadas pelo deslocamento físico.
+- **Áudio espacial e binaural** – investigação da posição, distância, direção e movimento do som em espaços reais ou virtuais.
 
 ### 🧠 Pensamento computacional e STEAM
 
