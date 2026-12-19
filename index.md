@@ -19,6 +19,14 @@ O **REMUS Livre é um repositório aberto, idealizado e criado por Nelson Pombo 
 
 ---
 
+## 👥 Equipe, instituições e colaboradores
+
+O REMUS Livre se relaciona com pessoas, grupos e instituições que participam de seus projetos, pesquisas e documentações.
+
+Consulte [Pesquisadores e colaboradores](projetos/pesquisadores-e-colaboradores.md) e [Instituições e financiamento](projetos/instituicoes-e-financiamento.md), dentro de [Projetos Integradores](projetos/).
+
+---
+
 ## 📑 Pilares Fundamentais
 
 Nossa curadoria é orientada por quatro núcleos epistemológicos:
