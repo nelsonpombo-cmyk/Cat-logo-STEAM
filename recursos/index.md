@@ -19,12 +19,41 @@ Uma ficha de recurso pode informar: `tipo`, faixa etária, duração, plataforma
 - [MuseScore](musescore.md) – Editor de partituras livre e colaborativo.
 - [LilyPond](lilypond.md) – Sistema de engraving musical baseado em texto.
 
-### 🎛️ Produção e edição de áudio
+### 🎚️ DAWs — Digital Audio Workstations
+
+Produção e edição de áudio, gravação, síntese e construção de timbres.
 
 - [Audacity](audacity.md) – Editor de áudio para gravação, edição e análise espectral.
 - [LMMS](lmms.md) – Estação de áudio digital para produção musical e beats.
 - [Ardour](ardour.md) – DAW para gravação e mixagem multipista.
 - [Hydrogen](hydrogen.md) – Drum machine e sequenciador de padrões rítmicos.
+- [openDAW](https://opendaw.org/en) – DAW livre, executada no navegador, com foco em educação, gravação, MIDI, síntese e colaboração.
+
+### 🎮 Áudio interativo, movimento e jogos
+
+Recursos para fazer o som responder a ações, deslocamentos, regras, imagens e estados de um jogo ou instalação.
+
+- [Godot — áudio](https://docs.godotengine.org/en/stable/tutorials/audio/index.html) – Motor livre para sincronizar música e efeitos com a movimentação e os eventos do jogo.
+- [Tone.js](https://tonejs.github.io/) – Framework Web Audio para música interativa, síntese, samples, efeitos e agendamento no navegador.
+- [p5.js](https://p5js.org/) e [p5.sound](https://p5js.org/reference/#/libraries/p5.sound) – Código criativo para combinar animação, interação, movimento e som.
+
+### 🎨 Arte sonora e áudio espacial
+
+Práticas e ferramentas para criar obras sonoras, instalações, narrativas espaciais e experiências baseadas em escuta e deslocamento.
+
+- **Arte sonora** – criação com ruído, voz, ambiente, gravação, silêncio, objetos, escuta e espacialização.
+- [ECHOES](https://echoes.xyz/) – plataforma para experiências de áudio locativo, soundwalks e narrativas acionadas pelo deslocamento físico.
+- **Áudio espacial e binaural** – investigação da posição, distância, direção e movimento do som em espaços reais ou virtuais.
+
+### 📻 Rádio, transmissão e escuta
+
+O rádio pode ser um laboratório de voz, escuta, pesquisa, paisagem sonora, entrevista, programação, transmissão e participação coletiva. Pode funcionar como atividade presencial, rádio escolar, podcast, instalação sonora ou transmissão pela internet.
+
+- [LibreTime](https://libretime.org/) – plataforma livre de automação e programação de rádio, com biblioteca de mídia, programas e agendamento.
+- [AzuraCast](https://www.azuracast.com/) – suíte livre e auto-hospedada para administrar rádios web, playlists, páginas públicas e transmissões.
+- [Icecast](https://icecast.org/) – servidor livre para transmissão de áudio e criação de rádios pela internet.
+- **Rádio-arte e rádio-documentário** – criação com voz, silêncio, entrevista, arquivo, música, ruído, paisagem sonora e montagem.
+- **Rádio de território** – escutas do entorno, mapas sonoros, relatos comunitários e programas produzidos com diferentes grupos.
 
 ### 🧠 Pensamento computacional e STEAM
 
@@ -33,7 +62,7 @@ Uma ficha de recurso pode informar: `tipo`, faixa etária, duração, plataforma
 
 ---
 
-## Jogos
+## 🎮 Jogos
 
 Jogos entram em Recursos como um tipo de recurso pedagógico, lúdico, musical ou investigativo. Eles podem ser usados em uma atividade, como etapa de um percurso ou como ponto de partida para a criação de novas regras.
 
@@ -46,9 +75,9 @@ Também podem ser incorporados jogos de escuta, jogos musicais presenciais, jogo
 
 ---
 
-## Instrumentos e interfaces
+## 🎛️ Instrumentos e interfaces
 
-### 🎛️ NIME – Novas Interfaces para Expressão Musical
+### 🎛️ NIME — Novas Interfaces para Expressão Musical
 
 - [Arduino](nime/arduino.md) – Microcontrolador para interfaces com sensores.
 - [Theremin de Luz](nime/theremin-luz.md) – Interface que transforma luz e sombra em som.
@@ -59,7 +88,7 @@ Também podem ser incorporados jogos de escuta, jogos musicais presenciais, jogo
 
 ---
 
-## Materiais e componentes
+## 🧰 Materiais e componentes
 
 Esta categoria reúne objetos, materiais e componentes físicos que podem participar de protótipos e instrumentos, sem confundi-los com softwares ou métodos:
 
@@ -74,15 +103,16 @@ A disponibilidade, o custo e a possibilidade de doação devem ser registrados e
 
 ---
 
-## Métodos e documentação
+## 📝 Métodos e documentação
 
 - [Diário de Bordo](metodos/diario-de-bordo.md) – Método pedagógico e instrumento de documentação, adaptável ao papel, ao áudio, à web ou a um futuro aplicativo offline.
+- [Modelo genérico de Diário de Bordo](../diario/modelo-diario-de-bordo.md) – Documento Markdown para baixar, imprimir, preencher e adaptar.
 
 O [arquivo do Diário](../diario/) reúne registros concretos ligados a Percursos e Projetos Integradores. O método é reutilizável; cada registro é situado e deve respeitar as condições éticas e de privacidade da pesquisa e da escola.
 
 ---
 
-## Referências pedagógicas
+## 📚 Referências pedagógicas
 
 - [Notação](notacao.md) – Guia sobre leitura e escrita musical.
 - [Produção Sonora](producao-sonora.md) – Roteiros e projetos para criação musical.
@@ -90,7 +120,7 @@ O [arquivo do Diário](../diario/) reúne registros concretos ligados a Percurso
 
 ---
 
-## Compatibilidade e acesso
+## 🔌 Compatibilidade e acesso
 
 Sempre que possível, as fichas devem indicar se o recurso funciona em **Linux, macOS, Windows, Android, iOS/iPadOS, Web ou em contexto físico/presencial**, além de informar se funciona **offline, online ou de modo híbrido**.
 
