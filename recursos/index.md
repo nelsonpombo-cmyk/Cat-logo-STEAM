@@ -45,6 +45,16 @@ Práticas e ferramentas para criar obras sonoras, instalações, narrativas espa
 - [ECHOES](https://echoes.xyz/) – plataforma para experiências de áudio locativo, soundwalks e narrativas acionadas pelo deslocamento físico.
 - **Áudio espacial e binaural** – investigação da posição, distância, direção e movimento do som em espaços reais ou virtuais.
 
+### 📻 Rádio, transmissão e escuta
+
+O rádio pode ser um laboratório de voz, escuta, pesquisa, paisagem sonora, entrevista, programação, transmissão e participação coletiva. Pode funcionar como atividade presencial, rádio escolar, podcast, instalação sonora ou transmissão pela internet.
+
+- [LibreTime](https://libretime.org/) – plataforma livre de automação e programação de rádio, com biblioteca de mídia, programas e agendamento.
+- [AzuraCast](https://www.azuracast.com/) – suíte livre e auto-hospedada para administrar rádios web, playlists, páginas públicas e transmissões.
+- [Icecast](https://icecast.org/) – servidor livre para transmissão de áudio e criação de rádios pela internet.
+- **Rádio-arte e rádio-documentário** – criação com voz, silêncio, entrevista, arquivo, música, ruído, paisagem sonora e montagem.
+- **Rádio de território** – escutas do entorno, mapas sonoros, relatos comunitários e programas produzidos com diferentes grupos.
+
 ### 🧠 Pensamento computacional e STEAM
 
 - [Sonic Pi](sonicpi.md) – Live coding musical com Ruby.
