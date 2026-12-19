@@ -48,6 +48,7 @@ O foco está no processo: o que se pergunta, o que se tenta, o que muda, o que s
 - **Ecossistema de Portfólio Sonoro STEAM** — documentação de hipóteses, protótipos e processos de criação.
 - **Estúdio Digital** — síntese, sampling, gravação e construção de timbres.
 - **Do Enigma à NIME** — sequência de investigação, desmontagem, sensores e criação de interfaces.
+- [Oficina de Podcast — Voz, Escuta e Território](../experiencias/oficina-de-podcast.md) — produção sonora coletiva com voz, entrevista, paisagem sonora, edição e publicação.
 
 ## Percursos de iniciação musical
 

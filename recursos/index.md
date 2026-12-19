@@ -54,6 +54,7 @@ O rádio pode ser um laboratório de voz, escuta, pesquisa, paisagem sonora, ent
 - [Icecast](https://icecast.org/) – servidor livre para transmissão de áudio e criação de rádios pela internet.
 - **Rádio-arte e rádio-documentário** – criação com voz, silêncio, entrevista, arquivo, música, ruído, paisagem sonora e montagem.
 - **Rádio de território** – escutas do entorno, mapas sonoros, relatos comunitários e programas produzidos com diferentes grupos.
+- [Oficina de Podcast — Voz, Escuta e Território](../experiencias/oficina-de-podcast.md) – experiência de produção sonora coletiva.
 
 ### 🧠 Pensamento computacional e STEAM
 
