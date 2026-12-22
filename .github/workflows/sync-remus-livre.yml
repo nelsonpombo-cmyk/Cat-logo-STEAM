@@ -1,0 +1,54 @@
+name: Sincronizar com o REMUS Livre
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 * * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    name: Atualizar espelho do REMUS Livre
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Baixar o Cat-logo-STEAM
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Baixar a fonte oficial do REMUS Livre
+        uses: actions/checkout@v4
+        with:
+          repository: remus-livre/remus-livre.github.io
+          ref: main
+          path: .remus-livre-source
+          fetch-depth: 1
+
+      - name: Sincronizar conteúdo
+        shell: bash
+        run: |
+          set -euo pipefail
+          rsync -a --delete \
+            --exclude='.git/' \
+            --exclude='.github/' \
+            --exclude='_config.yml' \
+            --exclude='CNAME' \
+            .remus-livre-source/ ./
+          rm -rf .remus-livre-source
+
+      - name: Publicar alterações do espelho
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "O espelho já está atualizado."
+            exit 0
+          fi
+          git commit -m "Sincroniza espelho com o REMUS Livre"
+          git push
