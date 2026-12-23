@@ -34,6 +34,7 @@ jobs:
           rsync -a --delete \
             --exclude='.git/' \
             --exclude='.github/' \
+            --exclude='.remus-livre-source/' \
             --exclude='_config.yml' \
             --exclude='CNAME' \
             .remus-livre-source/ ./
